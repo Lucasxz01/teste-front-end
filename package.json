@@ -1,0 +1,11 @@
+{"name": "teste-front-end",
+"version": "1.0",
+"type": "module",
+  "scripts": {
+    "test":"mocha"
+  },
+  "dependencies": {
+    "chai": "^6.2.1",
+    "mocha": "^11.7.5"
+  }
+}
